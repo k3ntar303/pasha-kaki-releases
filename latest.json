@@ -1,0 +1,6 @@
+{
+  "versionCode": 110,
+  "versionName": "0.7.10",
+  "apk": "https://raw.githubusercontent.com/k3ntar303/pasha-kaki-releases/main/pashagaki-110.apk",
+  "notes": "カメラをフルにした時、映像が上のボタン(×・フル・フラッシュ)に重なって見切れるのを修正"
+}
